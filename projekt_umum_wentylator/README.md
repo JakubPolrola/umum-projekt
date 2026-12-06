@@ -11,7 +11,3 @@ Projekt „Vibration analysis of a rotating machine”, Jakub Półrola, AGH WIM
 ## Uruchomienie
 
 Notebook pobiera dane i zdjęcia z tego repozytorium. Adres ustawia się w zmiennej `URL_REPO` w komórce z parametrami:
-
-```
-URL_REPO = "https://raw.githubusercontent.com/<login>/<repozytorium>/main/"
-```
